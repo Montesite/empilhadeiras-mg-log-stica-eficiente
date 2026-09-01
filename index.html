@@ -7,26 +7,686 @@
     <meta name="description" content="Rental MG Empilhadeiras - Locação, venda e manutenção de empilhadeiras e paleteiras na Grande São Paulo. Qualidade e eficiência na movimentação de cargas." />
     <meta name="author" content="Rental MG Empilhadeiras" />
     <meta name="keywords" content="empilhadeiras, locação empilhadeiras, manutenção empilhadeiras, paleteiras, São Paulo, Rental MG" />
-    
+    <link rel="canonical" href="https://rentalmgempilhadeiras.com.br/" />
+
     <meta property="og:title" content="Rental MG Empilhadeiras" />
     <meta property="og:description" content="Rental MG Empilhadeiras - Locação, venda e manutenção de empilhadeiras e paleteiras na Grande São Paulo. Qualidade e eficiência na movimentação de cargas." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/logo.png" />
+    <meta property="og:image" content="https://rentalmgempilhadeiras.com.br/images/logo.png" />
+    <meta property="og:url" content="https://rentalmgempilhadeiras.com.br/" />
     <meta property="og:locale" content="pt_BR" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Rental MG Empilhadeiras" />
     <meta name="twitter:description" content="Locação, venda e manutenção de empilhadeiras e paleteiras na Grande São Paulo." />
-    <meta name="twitter:image" content="/logo.png" />
-    
-    <link rel="icon" href="/logo.png" type="image/png" />
+    <meta name="twitter:image" content="https://rentalmgempilhadeiras.com.br/images/logo.png" />
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="css/styles.css?v=2" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Rental MG Empilhadeiras",
+      "image": "https://rentalmgempilhadeiras.com.br/images/logo.png",
+      "url": "https://rentalmgempilhadeiras.com.br/",
+      "telephone": "+551127377333",
+      "email": "financeiro@rentalmgempilhadeiras.com.br",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Avenida Mazzei, 138",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "openingHours": ["Mo-Th 08:00-18:00", "Fr 08:00-17:00"]
+    }
+    </script>
   </head>
 
   <body>
-    <div id="root"></div>
-    <!-- Rodapé MonteSite - Atualização Automática -->
-    <div id="montesite-footer-badge"></div>
-    <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
-    <script type="module" src="/src/main.tsx"></script>
+    <!-- Header -->
+    <header class="header" id="header">
+      <div class="container-custom">
+        <div class="header-inner">
+          <a href="#inicio" class="logo-link">
+            <img src="images/logo.png" alt="Rental MG Empilhadeiras" />
+            <span class="logo-text">Rental MG</span>
+          </a>
+
+          <nav class="nav-desktop">
+            <button class="nav-link" data-scroll="#inicio">Início</button>
+            <button class="nav-link" data-scroll="#sobre">Sobre</button>
+            <button class="nav-link" data-scroll="#servicos">Serviços</button>
+            <button class="nav-link" data-scroll="#planos">Planos</button>
+            <button class="nav-link" data-scroll="#contato">Contato</button>
+            <a class="nav-link icon-link" href="vitrine.html">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              Vitrine
+            </a>
+          </nav>
+
+          <div class="header-cta">
+            <a href="vitrine.html" class="btn btn-outline-solid btn-sm">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              Vitrine
+            </a>
+            <button class="btn btn-primary btn-sm" data-scroll="#contato">Fale conosco</button>
+          </div>
+
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+            <svg id="iconMenu" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+            <svg id="iconClose" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+
+        <div class="mobile-menu" id="mobileMenu">
+          <nav class="mobile-nav">
+            <button class="mobile-nav-link" data-scroll="#inicio">Início</button>
+            <button class="mobile-nav-link" data-scroll="#sobre">Sobre</button>
+            <button class="mobile-nav-link" data-scroll="#servicos">Serviços</button>
+            <button class="mobile-nav-link" data-scroll="#planos">Planos</button>
+            <button class="mobile-nav-link" data-scroll="#contato">Contato</button>
+            <a class="mobile-nav-link" href="vitrine.html">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              Vitrine
+            </a>
+            <div class="mobile-cta">
+              <a href="vitrine.html" class="btn btn-outline-solid btn-full">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                Ver Vitrine
+              </a>
+              <button class="btn btn-primary btn-full" data-scroll="#contato">Fale conosco</button>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="inicio" class="hero">
+        <div class="hero-bg" id="heroBg" style="background-image:url('images/hero-background.jpg')"></div>
+        <div class="hero-overlay"></div>
+        <div class="container-custom hero-content">
+          <div class="hero-inner">
+            <div class="hero-badge">
+              <span class="hero-badge-dot"><span class="animate-ping" style="position:absolute;inset:0;background:hsl(168 76% 42%);border-radius:9999px;opacity:0.75"></span></span>
+              <span class="label">Mais de 5 anos de experiência</span>
+            </div>
+
+            <h1>Rental MG <span class="gradient">Empilhadeiras</span></h1>
+
+            <h2>Soluções completas em locação, venda e manutenção de empilhadeiras e paleteiras para a grande São Paulo. Qualidade e eficiência na movimentação das suas cargas.</h2>
+
+            <p class="slogan">Rental MG sempre prontos para atender você.</p>
+
+            <div class="hero-cta">
+              <button class="btn btn-primary btn-lg" data-scroll="#contato">
+                Solicitar orçamento
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <a href="vitrine.html" class="btn btn-outline btn-lg">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                Ver Vitrine
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <p class="num">5+</p>
+                <p class="label2">Anos de experiência</p>
+              </div>
+              <div class="hero-stat">
+                <p class="num">100+</p>
+                <p class="label2">Clientes atendidos</p>
+              </div>
+              <div class="hero-stat">
+                <p class="num">24h</p>
+                <p class="label2">Suporte disponível</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sobre -->
+      <section id="sobre" class="section-padding" style="background:hsl(var(--background))">
+        <div class="container-custom">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Quem somos</span>
+            <h2>Conheça a Rental MG</h2>
+            <p>Uma empresa que nasceu da determinação e do sonho de fazer a diferença no mercado de movimentação de cargas.</p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text reveal">
+              <h3>Nossa história</h3>
+              <p>A Rental MG surgiu da busca constante e de nunca desistir. Continuamos um sonho de família, iniciado arduamente nos anos 90, quando o ramo era muito pequeno.</p>
+              <p>Crescer a cada dia mais é o nosso objetivo. Poder dividir os frutos do nosso crescimento com nossos colaboradores e fornecedores é nossa maior satisfação.</p>
+              <p>Há mais de cinco anos fornecemos serviços de qualidade e alto conhecimento aos nossos clientes, consolidando nossa posição no mercado da grande São Paulo.</p>
+            </div>
+            <div class="about-image-wrap reveal">
+              <img src="images/about-image.jpg" alt="Equipe Rental MG trabalhando com empilhadeiras em armazém moderno" />
+            </div>
+          </div>
+
+          <div class="mission-vision">
+            <div class="mv-card dark reveal">
+              <div class="mv-card-head">
+                <div class="mv-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                </div>
+                <h4>Nossa missão</h4>
+              </div>
+              <p>Oferecer empilhadeiras e paleteiras, bem como serviços de manutenção que efetivem a qualidade da logística das empresas da grande São Paulo.</p>
+            </div>
+            <div class="mv-card light reveal">
+              <div class="mv-card-head">
+                <div class="mv-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                </div>
+                <h4>Nossa visão</h4>
+              </div>
+              <p>Ser referência em soluções de movimentação de cargas, reconhecidos pela excelência em atendimento e qualidade dos nossos serviços.</p>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="values-title">Nossos valores</h3>
+            <div class="values-grid">
+              <div class="value-card">
+                <div class="value-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.29 1.51 4.04 3 5.5l7 7Z"/></svg>
+                </div>
+                <h4>Transparência</h4>
+                <p>Atuamos eticamente com nossos clientes, colaboradores e fornecedores.</p>
+              </div>
+              <div class="value-card">
+                <div class="value-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 11 13 11 11"/></svg>
+                </div>
+                <h4>Sustentabilidade</h4>
+                <p>Cuidado ao meio ambiente em todas as nossas operações.</p>
+              </div>
+              <div class="value-card">
+                <div class="value-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+                </div>
+                <h4>Melhoria contínua</h4>
+                <p>Entregar resultados melhores a cada dia é nosso compromisso.</p>
+              </div>
+              <div class="value-card">
+                <div class="value-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h4>Eficiência</h4>
+                <p>Eficiência e eficácia na logística com foco na movimentação de cargas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Serviços -->
+      <section id="servicos" class="section-padding services-section">
+        <div class="services-bg" style="background-image:url('images/bg-services.jpg')"></div>
+        <div class="services-overlay"></div>
+        <div class="container-custom services-inner">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">O que fazemos</span>
+            <h2>Nossos serviços</h2>
+            <p>Soluções completas em empilhadeiras e paleteiras para sua empresa. Da locação à manutenção, cuidamos de tudo para você.</p>
+          </div>
+
+          <div class="showcase-grid reveal">
+            <div class="showcase-card">
+              <img src="images/service-rental.jpg" alt="Empilhadeira moderna disponível para locação" />
+              <div class="showcase-overlay">
+                <div>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+                  <h3>Locação</h3>
+                </div>
+              </div>
+            </div>
+            <div class="showcase-card">
+              <img src="images/service-maintenance.jpg" alt="Técnico realizando manutenção em empilhadeira" />
+              <div class="showcase-overlay">
+                <div>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+                  <h3>Manutenção</h3>
+                </div>
+              </div>
+            </div>
+            <div class="showcase-card span-2">
+              <img src="images/service-parts.jpg" alt="Estoque de peças e componentes para empilhadeiras" />
+              <div class="showcase-overlay">
+                <div>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+                  <h3>Peças</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="services-grid">
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+              </div>
+              <h3>Locação de empilhadeiras</h3>
+              <p>Empilhadeiras diesel, GLP e elétricas para sua operação. Contratos flexíveis e equipamentos de qualidade.</p>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              </div>
+              <h3>Compra e venda</h3>
+              <p>Comercialização de empilhadeiras e paleteiras. Equipamentos novos e seminovos com garantia.</p>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+              </div>
+              <h3>Troca de equipamentos</h3>
+              <p>Realize a troca do seu equipamento antigo por um novo. Avaliação justa e negociação transparente.</p>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+              </div>
+              <h3>Manutenção corretiva</h3>
+              <p>Reparo de falhas e defeitos em empilhadeiras de todos os tipos. Atendimento rápido e eficiente.</p>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 11 3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </div>
+              <h3>Manutenção preventiva</h3>
+              <p>Inspeções programadas para evitar quebras e prolongar a vida útil dos seus equipamentos.</p>
+            </div>
+            <div class="service-card reveal">
+              <div class="service-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+              </div>
+              <h3>Manutenção preditiva</h3>
+              <p>Monitoramento avançado para identificar problemas antes que eles aconteçam.</p>
+            </div>
+          </div>
+
+          <div class="pallet-cta reveal">
+            <div class="pallet-grid">
+              <div class="pallet-text">
+                <h3>Manutenção de paleteiras</h3>
+                <p>Também oferecemos manutenção especializada para paleteiras manuais e elétricas. Nossa equipe técnica está preparada para atender todos os modelos e marcas do mercado.</p>
+                <button class="btn btn-primary btn-full" data-scroll="#contato" style="width:auto">Solicitar orçamento</button>
+              </div>
+              <div class="pallet-visual">
+                <div class="pallet-circles">
+                  <div class="pallet-circles-inner">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Marcas -->
+      <section class="section-padding brands-section">
+        <div class="container-custom">
+          <div class="reveal">
+            <h2>Marcas com as Quais Trabalhamos</h2>
+            <p>Trabalhamos com as principais marcas do mercado de empilhadeiras e equipamentos de movimentação</p>
+          </div>
+          <div class="brands-track-wrap reveal">
+            <div class="brands-track" id="brandsTrack">
+              <div class="brand-card"><img src="images/brands/brand-1.avif" alt="Marca parceira 1" /></div>
+              <div class="brand-card"><img src="images/brands/brand-2.avif" alt="Marca parceira 2" /></div>
+              <div class="brand-card"><img src="images/brands/brand-3.avif" alt="Marca parceira 3" /></div>
+              <div class="brand-card"><img src="images/brands/brand-4.avif" alt="Marca parceira 4" /></div>
+              <div class="brand-card"><img src="images/brands/brand-5.avif" alt="Marca parceira 5" /></div>
+              <div class="brand-card"><img src="images/brands/brand-6.avif" alt="Marca parceira 6" /></div>
+              <div class="brand-card"><img src="images/brands/brand-7.avif" alt="Marca parceira 7" /></div>
+              <div class="brand-card"><img src="images/brands/brand-8.avif" alt="Marca parceira 8" /></div>
+              <div class="brand-card"><img src="images/brands/brand-9.avif" alt="Marca parceira 9" /></div>
+              <div class="brand-card"><img src="images/brands/brand-10.avif" alt="Marca parceira 10" /></div>
+              <!-- duplicado para loop contínuo -->
+              <div class="brand-card"><img src="images/brands/brand-1.avif" alt="" aria-hidden="true" /></div>
+              <div class="brand-card"><img src="images/brands/brand-2.avif" alt="" aria-hidden="true" /></div>
+              <div class="brand-card"><img src="images/brands/brand-3.avif" alt="" aria-hidden="true" /></div>
+              <div class="brand-card"><img src="images/brands/brand-4.avif" alt="" aria-hidden="true" /></div>
+              <div class="brand-card"><img src="images/brands/brand-5.avif" alt="" aria-hidden="true" /></div>
+              <div class="brand-card"><img src="images/brands/brand-6.avif" alt="" aria-hidden="true" /></div>
+              <div class="brand-card"><img src="images/brands/brand-7.avif" alt="" aria-hidden="true" /></div>
+              <div class="brand-card"><img src="images/brands/brand-8.avif" alt="" aria-hidden="true" /></div>
+              <div class="brand-card"><img src="images/brands/brand-9.avif" alt="" aria-hidden="true" /></div>
+              <div class="brand-card"><img src="images/brands/brand-10.avif" alt="" aria-hidden="true" /></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vitrine -->
+      <section id="vitrine" class="section-padding vitrine-section">
+        <div class="vitrine-bg" style="background-image:url('images/bg-vitrine.jpg')"></div>
+        <div class="vitrine-overlay"></div>
+        <div class="container-custom vitrine-inner">
+          <div class="section-header reveal">
+            <div class="vitrine-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <span>Novidade</span>
+            </div>
+            <h2>Conheça Nossa <span style="color:hsl(var(--primary))">Vitrine de Produtos</span></h2>
+            <p>Explore nossa seleção de empilhadeiras, paleteiras e equipamentos disponíveis para locação e venda. Encontre a solução perfeita para sua operação.</p>
+          </div>
+
+          <div class="vitrine-gallery reveal">
+            <div class="vitrine-img-card">
+              <img src="images/forklift-operator.jpg" alt="Operador de empilhadeira profissional" />
+              <div class="vitrine-img-caption">
+                <h3>Operação Segura</h3>
+                <p>Equipamentos confiáveis para sua operação</p>
+              </div>
+            </div>
+            <div class="vitrine-img-card">
+              <img src="images/pallet-jack.jpg" alt="Paleteira elétrica moderna" />
+              <div class="vitrine-img-caption">
+                <h3>Equipamentos Modernos</h3>
+                <p>Paleteiras e empilhadeiras de última geração</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="vitrine-features reveal">
+            <div class="vitrine-feature">
+              <div class="vitrine-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+              </div>
+              <h3>Entrega Rápida</h3>
+              <p>Entregamos em toda a grande São Paulo com agilidade</p>
+            </div>
+            <div class="vitrine-feature">
+              <div class="vitrine-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/></svg>
+              </div>
+              <h3>Garantia de Qualidade</h3>
+              <p>Equipamentos revisados e prontos para uso</p>
+            </div>
+            <div class="vitrine-feature">
+              <div class="vitrine-feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <h3>Disponibilidade Imediata</h3>
+              <p>Estoque disponível para pronta entrega</p>
+            </div>
+          </div>
+
+          <div class="vitrine-cta-card reveal">
+            <div class="vitrine-cta-inner">
+              <div class="vitrine-cta-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              </div>
+              <h3>Veja Todos os Equipamentos Disponíveis</h3>
+              <p>Acesse nossa vitrine completa e encontre empilhadeiras, paleteiras e peças com os melhores preços do mercado.</p>
+              <a href="vitrine.html" class="btn btn-primary btn-lg">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                Acessar Vitrine
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Planos -->
+      <section id="planos" class="section-padding plans-section">
+        <div class="plans-bg" style="background-image:url('images/bg-plans.jpg')"></div>
+        <div class="plans-overlay"></div>
+        <div class="container-custom plans-inner">
+          <div class="section-header light reveal">
+            <span class="section-eyebrow">Contrate</span>
+            <h2>Contratos de manutenção</h2>
+            <p>Mantenha seus equipamentos sempre em perfeito funcionamento com nossos contratos de manutenção personalizados.</p>
+          </div>
+
+          <div class="plan-card reveal">
+            <div class="plan-card-header">
+              <h3>Contrato personalizado</h3>
+              <p>Valores de acordo com a quantidade de equipamentos e particularidades de cada cliente</p>
+            </div>
+            <div class="plan-card-body">
+              <div class="plan-highlights">
+                <div class="plan-highlight">
+                  <div class="plan-highlight-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+                  </div>
+                  <h4>Visitas mensais</h4>
+                  <p>Agendamento regular para manutenção</p>
+                </div>
+                <div class="plan-highlight">
+                  <div class="plan-highlight-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1Z"/></svg>
+                  </div>
+                  <h4>Itens preventivos</h4>
+                  <p>Fornecimento incluso no contrato</p>
+                </div>
+                <div class="plan-highlight">
+                  <div class="plan-highlight-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+                  </div>
+                  <h4>Suporte técnico</h4>
+                  <p>Equipe especializada à disposição</p>
+                </div>
+              </div>
+
+              <div class="plan-benefits">
+                <div class="plan-benefit">
+                  <div class="plan-benefit-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                  <span>Visitas agendadas mensalmente</span>
+                </div>
+                <div class="plan-benefit">
+                  <div class="plan-benefit-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                  <span>Fornecimento de itens preventivos</span>
+                </div>
+                <div class="plan-benefit">
+                  <div class="plan-benefit-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                  <span>Atendimento prioritário</span>
+                </div>
+                <div class="plan-benefit">
+                  <div class="plan-benefit-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                  <span>Relatórios técnicos detalhados</span>
+                </div>
+                <div class="plan-benefit">
+                  <div class="plan-benefit-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                  <span>Suporte técnico dedicado</span>
+                </div>
+                <div class="plan-benefit">
+                  <div class="plan-benefit-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+                  <span>Preços especiais em peças</span>
+                </div>
+              </div>
+
+              <div class="plan-cta">
+                <button class="btn btn-primary" data-scroll="#contato">Solicitar proposta personalizada</button>
+                <p>Entre em contato para receber uma proposta adequada às suas necessidades</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contato -->
+      <section id="contato" class="section-padding contact-section">
+        <div class="contact-bg" style="background-image:url('images/bg-contact.jpg')"></div>
+        <div class="contact-overlay"></div>
+        <div class="container-custom contact-inner">
+          <div class="section-header reveal">
+            <span class="section-eyebrow">Fale conosco</span>
+            <h2>Entre em contato</h2>
+            <p>Estamos prontos para atender você. Entre em contato conosco para solicitar orçamentos, tirar dúvidas ou conhecer mais sobre nossos serviços.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <h3>Informações de contato</h3>
+
+              <div class="contact-item">
+                <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                <div>
+                  <p class="label">Endereço</p>
+                  <p class="value">Avenida Mazzei, 138</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+                <div>
+                  <p class="label">E-mail</p>
+                  <a class="value" href="mailto:financeiro@rentalmgempilhadeiras.com.br">financeiro@rentalmgempilhadeiras.com.br</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+                <div>
+                  <p class="label">Horário de funcionamento</p>
+                  <p class="value">Segunda a Quinta: 08:00 - 18:00 | Sexta: 08:00 - 17:00</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37Z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></div>
+                <div>
+                  <p class="label">Instagram</p>
+                  <a class="value" href="https://instagram.com/rentalmgempilhadeiras" target="_blank" rel="noopener noreferrer">@rentalmgempilhadeiras</a>
+                </div>
+              </div>
+
+              <div class="whatsapp-cta">
+                <h4>Atendimento rápido via WhatsApp</h4>
+                <p>Precisa de um orçamento urgente? Fale diretamente conosco pelo WhatsApp.</p>
+                <a class="whatsapp-link" href="https://wa.me/551127377333" target="_blank" rel="noopener noreferrer">
+                  <img src="images/whatsapp-icon.png" alt="" />
+                  Chamar no WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <div class="reveal">
+              <div class="contact-form-card">
+                <h3>Solicite seu orçamento</h3>
+                <p>Preencha os dados abaixo e nossa equipe entrará em contato com uma proposta personalizada.</p>
+
+                <form id="orcamentoForm">
+                  <div style="position:absolute;left:-9999px" aria-hidden="true">
+                    <label for="website">Não preencher</label>
+                    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="name">Nome *</label>
+                      <input type="text" id="name" name="nome" required placeholder="Seu nome" />
+                    </div>
+                    <div class="form-group">
+                      <label for="company">Empresa *</label>
+                      <input type="text" id="company" name="empresa" required placeholder="Nome da empresa" />
+                    </div>
+                  </div>
+
+                  <div class="form-row">
+                    <div class="form-group">
+                      <label for="email">E-mail *</label>
+                      <input type="email" id="email" name="email" required placeholder="seu@email.com" />
+                    </div>
+                    <div class="form-group">
+                      <label for="phone">Celular *</label>
+                      <input type="tel" id="phone" name="telefone" required placeholder="(11) 99999-9999" />
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="orderNumber">Número do pedido</label>
+                    <input type="text" id="orderNumber" name="pedido" placeholder="Ex: 12345" />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="message">Detalhes do orçamento *</label>
+                    <textarea id="message" name="mensagem" rows="4" required placeholder="Conte-nos qual equipamento e tipo de serviço você precisa..."></textarea>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary btn-full btn-lg">Solicitar orçamento</button>
+                  <p id="orcamentoFeedback" style="margin-top:0.75rem;font-size:0.875rem;display:none"></p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container-custom footer-container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo-row">
+              <div class="logo-box">
+                <img src="images/logo.png" alt="Rental MG Empilhadeiras" />
+              </div>
+              <span>Rental MG Empilhadeiras</span>
+            </div>
+            <p>Soluções completas em locação, venda e manutenção de empilhadeiras e paleteiras para a grande São Paulo. Rental MG sempre prontos para atender você.</p>
+            <p class="footer-cnpj">CNPJ: 44.533.328/0001-49</p>
+          </div>
+
+          <div>
+            <h4>Contato</h4>
+            <ul class="footer-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Avenida Mazzei, 138</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <a href="mailto:financeiro@rentalmgempilhadeiras.com.br">financeiro@rentalmgempilhadeiras.com.br</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37Z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                <a href="https://instagram.com/rentalmgempilhadeiras" target="_blank" rel="noopener noreferrer">@rentalmgempilhadeiras</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Horário</h4>
+            <div class="footer-hours">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <p>Segunda a Quinta</p>
+                <p class="strong">08:00 - 18:00</p>
+                <p style="margin-top:0.5rem">Sexta</p>
+                <p class="strong">08:00 - 17:00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="year"></span> Rental MG Empilhadeiras. Todos os direitos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- WhatsApp flutuante -->
+    <a href="https://wa.me/551127377333" target="_blank" rel="noopener noreferrer" aria-label="Contato via WhatsApp" class="whatsapp-float" style="box-shadow:0 0 20px rgba(37,211,102,0.5), 0 0 40px rgba(37,211,102,0.3)">
+      <span class="animate-ping" style="position:absolute;inset:0;border-radius:9999px;background:rgba(37,211,102,0.3)"></span>
+      <span class="animate-pulse" style="position:absolute;inset:0;border-radius:9999px;background:rgba(37,211,102,0.2);animation-delay:0.5s"></span>
+      <img src="images/whatsapp-icon.png" alt="WhatsApp" style="position:relative;z-index:1" />
+    </a>
+
+    <script src="js/script.js"></script>
   </body>
 </html>
